@@ -1,0 +1,18 @@
+meme_dict = {
+            "CRINGE": "Algo excepcionalmente raro o embarazoso",
+            "LOL": "Una respuesta común a algo gracioso", 
+            "FUNAR": "Significa cancelar, boicotear o criticar masivamente a alguien (usualmente             en redes sociales) por haber hecho algo inapropiado o controversial",
+            "NPC": "Siglas de Non-Player Character (personaje no jugador). Lo usan para                      referirse a una persona que no tiene personalidad propia, no piensa por sí misma o               actúa de forma muy monótona en la vida real",
+            "AESTHETIC": "Sirve para describir algo que tiene una estética visualmente atractiva             o un estilo bien definido (como una moda o decoración)", 
+            "GHOSTING": "Describe la acción de desaparecer sin dar explicaciones, cortando toda             comunicación repentinamente, por lo general al salir con alguien o incluso en el                 ámbito laboral"
+           }
+
+word = input("Escribe una palabra que no entiendas (¡con mayúsculas!): ")
+
+if word in meme_dict.keys():
+    # ¿Qué debemos hacer si se encuentra la palabra?
+    print(meme_dict[word]) 
+else:
+    # ¿Qué hacer si no se encuentra la palabra?
+   print("Losiento la palabra buscada no se encuentra,")
+   
